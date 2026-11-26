@@ -1,0 +1,19 @@
+{
+  "name": "pi-melon-cream",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Melon-cream's pi extensions. Install once, toggle per extension.",
+  "keywords": [
+    "pi",
+    "pi-extension",
+    "pi-package",
+    "monorepo"
+  ],
+  "license": "MIT",
+  "author": "Melon-cream <83453772+Melon-cream@users.noreply.github.com>",
+  "pi": {
+    "extensions": [
+      "./packages/classifier-adapter/index.ts"
+    ]
+  }
+}

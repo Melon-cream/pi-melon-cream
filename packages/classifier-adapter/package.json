@@ -1,0 +1,20 @@
+{
+  "name": "pi-classifier-adapter",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Registers a local System One classifier endpoint as a pi provider for classifier-routed policy decisions.",
+  "keywords": [
+    "pi",
+    "pi-extension",
+    "pi-package",
+    "classifier",
+    "system-one"
+  ],
+  "license": "MIT",
+  "author": "Melon-cream <83453772+Melon-cream@users.noreply.github.com>",
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}
